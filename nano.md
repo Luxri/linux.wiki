@@ -1,0 +1,1 @@
+nano är ett textredigerings program. genom att skriva nano så öppnas nano verktyget. I detta verktyg kan man använda ^ för att utföra olika kommandon som tex ^x vilket stänger verktyget eller ^o för att skriva ut det valda dokumentet. 
